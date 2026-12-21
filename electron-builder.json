@@ -1,0 +1,33 @@
+{
+  "appId": "com.mirana.desktop",
+  "productName": "MIRANA",
+  "copyright": "MIRANA",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "asar": true,
+  "compression": "maximum",
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ]
+  },
+  "nsis": {
+    "artifactName": "MIRANA-Setup-${version}.exe",
+    "oneClick": true,
+    "perMachine": false,
+    "allowElevation": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "MIRANA",
+    "deleteAppDataOnUninstall": false
+  }
+}
