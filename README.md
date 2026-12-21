@@ -4,16 +4,24 @@ A local-first desktop-style web app for finding **hackathons, ideathons, datatho
 
 Everything is stored in your browser. No backend, no account, no telemetry.
 
+Repository: https://github.com/kairox-holic/mirana
+
 ![Stack](https://img.shields.io/badge/stack-React%2018%20%2B%20Vite%20%2B%20TypeScript-6c5ce7)
 
 ---
 
 ## Quick start
 
+Clone the repository, then install and run:
+
 ```bash
+git clone https://github.com/kairox-holic/mirana.git
+cd mirana
 npm install
 npm run dev
 ```
+
+Or download the ZIP from GitHub (Code → Download ZIP), unzip it, then run `npm install` and `npm run dev` inside the folder.
 
 Then open **http://127.0.0.1:5173/**.
 
@@ -132,7 +140,7 @@ A **Local demo deck** provider is included so the player UI works with no accoun
 The app is customizable from **Settings**:
 
 - **Appearance** — 6 themes (Midnight, Monochrome, Anime, Cyberpunk, Solar, Paper), accent override with a colour picker, font (Inter / JetBrains Mono / Instrument Serif), font scale, density, corner radius, glow, glass blur, pixel texture, sidebar on/off.
-- **Wallpapers** — 4 bundled wallpapers, any custom image URL, and a dim slider.
+- **Wallpapers** — 4 bundled wallpapers, any custom image URL, and a dim slider. (The 4 bundled wallpaper images are not committed to this repository; add them to `public/wallpapers/` locally if you want that feature.)
 - **Interests** — 16 tags that drive the match score and feed ranking.
 - **Discovery** — allowed types and modes, minimum match, hide-expired toggle, default sort.
 - **Custom sources** — add any JSON endpoint or RSS feed that lists opportunities. Remote sources must allow CORS from the app's origin.
@@ -176,7 +184,7 @@ src/
     theme.ts               # theme tokens + appearance application
     spotify.ts             # OAuth PKCE, token refresh, Web API calls
     spicetify.ts           # local bridge (WebSocket + HTTP)
-public/wallpapers/         # bundled wallpaper art
+public/wallpapers/         # bundled wallpaper art (4 images not committed; add locally)
 ```
 
 Routing is hash-based (`#/desktop`, `#/settings/music`, …) so the static build works from any host without server rewrites.
